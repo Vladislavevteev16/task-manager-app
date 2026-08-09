@@ -1,0 +1,64 @@
+.header {
+  display: flex;
+  align-items: center;
+  background: var(--bg-header-footer);
+  padding: 0 1.5rem;
+  position: sticky;
+  top: 0;
+  z-index: 100;
+}
+
+.container {
+  width: 100%;
+  max-width: 1200px;
+  margin: 0 auto;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.logo {
+  color: white;
+  font-size: 1.3rem;
+  font-weight: 700;
+  text-decoration: none;
+  font-family: "Google Sans";
+}
+
+.logo:hover {
+  color: var(--text-link-hover);
+}
+
+.actions {
+  display: flex;
+  gap: 0.8rem;
+  align-items: center;
+}
+
+.tasksLink {
+  color: var(--text-link) !important;
+  font-family: "Google Sans";
+}
+
+.tasksLink:hover {
+  color: var(--text-link-hover) !important;
+}
+
+.createTaskButton {
+  background-color: var(--button-color);
+  font-family: "Google Sans";
+}
+
+.createTaskButton:hover {
+  background-color: var(--button-color-hover) !important;
+}
+
+.logoutButton {
+  color: var(--text-link) !important;
+  font-size: 1.3rem;
+  margin-left: 0.2rem;
+}
+
+.logoutButton:hover {
+  color: #e97779 !important;
+}

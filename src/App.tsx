@@ -1,8 +1,15 @@
-import { Routes } from "react-router-dom";
+import { Routes, Route } from "react-router-dom";
+
+import { Layout } from "./components/common/Layout";
+
 import "./App.css";
 
 function App() {
-  return <Routes></Routes>;
+  return (
+    <Routes>
+      <Route path="/" element={<Layout />}></Route>
+    </Routes>
+  );
 }
 
 export default App;
