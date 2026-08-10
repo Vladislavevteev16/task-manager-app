@@ -31,6 +31,28 @@
       "status": "todo",
       "priority": "low",
       "createdAt": "2026-08-12T16:45:00Z"
+    },
+    {
+      "title": "вывв",
+      "description": "ывфв",
+      "status": "todo",
+      "priority": "medium",
+      "id": "Im2I6o_7zMg"
+    },
+    {
+      "title": "ппчап",
+      "description": "пчпп",
+      "status": "todo",
+      "priority": "medium",
+      "id": "hHWeFugipTk"
+    },
+    {
+      "title": "dsad",
+      "description": "dasdasd",
+      "status": "todo",
+      "priority": "medium",
+      "id": "3elz29A2-V8"
     }
-  ]
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
 }

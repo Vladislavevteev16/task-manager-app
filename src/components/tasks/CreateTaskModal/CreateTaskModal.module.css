@@ -1,0 +1,253 @@
+.modalForm {
+  width: 480px;
+  min-height: 500px;
+  background: #aeaeb739;
+  backdrop-filter: blur(12px);
+  display: flex;
+  flex-direction: column;
+  border-radius: 20px;
+  padding: 30px 40px;
+  border: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.modalForm h2 {
+  color: #ffffff;
+  font-family: "Google Sans";
+  font-size: 1.4rem;
+  font-weight: 600;
+  margin: 0 0 24px 0;
+  text-align: center;
+  padding-bottom: 15px;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.06);
+}
+
+.modalForm :global(.ant-form-item) {
+  margin-bottom: 20px;
+}
+
+.modalForm :global(.ant-form-item-label > label) {
+  color: #e0e0e0;
+  font-weight: 600;
+  font-size: 12px;
+  font-family: "Google Sans";
+}
+
+.modalForm :global(.ant-form-item-explain-error) {
+  font-size: 11px;
+  color: #ef4444;
+  margin-top: 4px;
+  font-family: "Google Sans";
+}
+
+.modalForm :global(.ant-input) {
+  background: #14141e;
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  border-radius: 8px;
+  color: #ffffff;
+  font-size: 0.7rem;
+  font-family: "Google Sans";
+  padding: 8px 14px;
+  transition: all 0.2s ease;
+}
+
+.modalForm :global(.ant-input) {
+  height: 38px;
+}
+
+.modalForm :global(.ant-input::placeholder) {
+  color: rgba(255, 255, 255, 0.3);
+}
+
+.modalForm :global(.ant-input:focus) {
+  border-color: #3b82f6;
+  box-shadow: 0 0 0 2px rgba(59, 130, 246, 0.15);
+}
+
+.modalForm :global(.ant-select) {
+  background: #14141e;
+  width: 100%;
+  color: #e0e0e0;
+  font-family: "Google Sans";
+}
+
+.modalForm :global(.ant-select .ant-select-content) {
+  font-size: 0.7rem;
+  font-weight: 400;
+  font-family: "Google Sans";
+}
+
+.modalForm :global(.ant-select .ant-select-selector) {
+  border-radius: 8px;
+  height: 38px;
+  color: #ffffff;
+  transition: all 0.2s ease;
+}
+
+.modalForm :global(.ant-select .ant-select-selection-placeholder) {
+  color: rgba(255, 255, 255, 0.3);
+  line-height: 36px;
+}
+
+.modalForm :global(.ant-select .ant-select-selection-item) {
+  color: #ffffff;
+  line-height: 36px;
+}
+
+.modalForm :global(.ant-select .ant-select-arrow) {
+  color: rgba(255, 255, 255, 0.4);
+}
+
+.modalForm :global(.ant-select:hover .ant-select-selector) {
+  border-color: rgba(255, 255, 255, 0.3);
+}
+
+.modalForm :global(.ant-select-focused .ant-select-selector) {
+  border-color: #3b82f6;
+  box-shadow: 0 0 0 2px rgba(59, 130, 246, 0.15);
+}
+
+.modalForm :global(.ant-select-dropdown) {
+  background: #14141e;
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  border-radius: 8px;
+  padding: 4px;
+}
+.modalForm :global(.ant-select-dropdown .ant-select-item-option-content) {
+  font-size: 0.7rem;
+}
+
+:global(.ant-select-dropdown .ant-select-item) {
+  color: #e0e0e0;
+  border-radius: 6px;
+  padding: 8px 14px;
+  font-size: 1rem;
+}
+
+.modalForm :global(.ant-select-dropdown .ant-select-item:hover) {
+  background: rgba(255, 255, 255, 0.05);
+}
+
+.modalForm :global(.ant-select-dropdown .ant-select-item-option-selected) {
+  background: rgba(59, 130, 246, 0.15);
+}
+
+.row {
+  display: flex;
+  gap: 16px;
+}
+
+.halfWidth {
+  flex: 1;
+}
+
+.actions {
+  display: flex;
+  justify-content: center;
+  gap: 12px;
+  margin-top: 8px;
+  padding-top: 16px;
+  border-top: 1px solid rgba(255, 255, 255, 0.06);
+}
+
+.cancelButton,
+.submitButton {
+  height: 42px;
+  padding: 0 28px;
+  background: transparent;
+  color: #ffffff;
+  font-family: "Google Sans";
+  border-radius: 8px;
+  font-size: 14px;
+  font-weight: 600;
+  border: 1px solid rgba(255, 255, 255, 0.15);
+  cursor: pointer;
+  transition: all 0.2s ease;
+  min-width: 120px;
+}
+
+.submitButton {
+  background: rgba(255, 255, 255, 0.06);
+  border-color: rgba(255, 255, 255, 0.2);
+}
+
+.cancelButton:hover {
+  background: rgba(255, 255, 255, 0.05);
+  border-color: rgba(255, 255, 255, 0.3);
+}
+
+.submitButton:hover:not(:disabled) {
+  background: rgba(255, 255, 255, 0.1);
+  border-color: #3b82f6;
+}
+
+.submitButton:disabled {
+  opacity: 0.4;
+  cursor: not-allowed;
+}
+
+@media (max-width: 768px) {
+  .modalForm {
+    width: 420px;
+    min-height: 450px;
+    padding: 28px 32px;
+  }
+  .modalForm h2 {
+    font-size: 1.2rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .modalForm {
+    width: 340px;
+    min-height: 420px;
+    padding: 24px;
+    border-radius: 16px;
+  }
+  .modalForm h2 {
+    font-size: 1.1rem;
+    margin-bottom: 16px;
+    padding-bottom: 12px;
+  }
+  .modalForm :global(.ant-form-item) {
+    margin-bottom: 16px;
+  }
+  .row {
+    flex-direction: column;
+    gap: 0;
+  }
+  .actions {
+    flex-direction: column-reverse;
+    gap: 8px;
+    margin-top: 4px;
+  }
+  .cancelButton,
+  .submitButton {
+    width: 100%;
+    min-width: unset;
+  }
+}
+
+@media (max-width: 376px) {
+  .modalForm {
+    width: 290px;
+    min-height: 400px;
+    padding: 20px 16px;
+    border-radius: 14px;
+  }
+  .modalForm h2 {
+    font-size: 1rem;
+  }
+  .modalForm :global(.ant-input) {
+    height: 34px;
+    font-size: 13px;
+    padding: 6px 12px;
+  }
+  .modalForm :global(.ant-select .ant-select-selector) {
+    height: 34px;
+  }
+  .cancelButton,
+  .submitButton {
+    height: 36px;
+    font-size: 12px;
+  }
+}

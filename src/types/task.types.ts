@@ -13,8 +13,8 @@ export type Task = {
 export type CreateTaskDto = Omit<Task, "id" | "createdAt">;
 export type UpdateTaskDto = Partial<CreateTaskDto>;
 
-export const STATUSES: Status[] = ["todo", "in_progress", "done"];
-export const PRIORITIES: Priority[] = ["low", "medium", "high"];
+export const STATUSES = ["todo", "in_progress", "done"] as const;
+export const PRIORITIES = ["low", "medium", "high"] as const;
 
 export const STATUS_LABELS: Record<Status, string> = {
   todo: "К выполнению",
