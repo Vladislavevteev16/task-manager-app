@@ -6,12 +6,15 @@ import { useForm, Controller } from "react-hook-form";
 
 import { zodResolver } from "@hookform/resolvers/zod";
 
-import { useTasks } from "../../../hooks/useTasks";
+import { useAppDispatch } from "../../../redux/store/hooks";
+
+import { useTaskManager } from "../../../hooks/useTaskManager";
+
+import { closeCreateModal } from "../../../redux/slices/uiSlice";
 
 import { STATUSES, PRIORITIES } from "../../../types/task.types";
 
 import s from "./CreateTaskModal.module.css";
-
 
 const createTaskSchema = z.object({
   title: z
@@ -25,12 +28,12 @@ const createTaskSchema = z.object({
 
 export type CreateTaskFormValues = z.infer<typeof createTaskSchema>;
 
-type CreateTaskModalProps = {
-  onClose?: () => void;
-};
+export const CreateTaskModal = () => {
+  const dispatch = useAppDispatch();
 
-export const CreateTaskModal = ({ onClose }: CreateTaskModalProps) => {
-  const { createTask, isCreating } = useTasks();
+  const { createTask, isCreating } = useTaskManager();
+
+  const handleCloseModal = () => dispatch(closeCreateModal());
 
   const {
     control,
@@ -49,10 +52,12 @@ export const CreateTaskModal = ({ onClose }: CreateTaskModalProps) => {
   });
 
   const handleCreateTask = async (data: CreateTaskFormValues) => {
+    const dataWithDate = { ...data, createdAt: new Date().toISOString() };
+
     try {
-      await createTask(data);
+      await createTask(dataWithDate);
+      handleCloseModal();
       reset();
-      onClose?.();
     } catch (e) {
       console.error("Failed to create task:", e);
     }
@@ -154,7 +159,7 @@ export const CreateTaskModal = ({ onClose }: CreateTaskModalProps) => {
           <button
             className={s.cancelButton}
             type="button"
-            onClick={onClose}
+            onClick={handleCloseModal}
             disabled={isLoading}
           >
             Cancel

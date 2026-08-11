@@ -1,15 +1,48 @@
 .layout {
   min-height: 100vh;
+  height: 100vh;
+  overflow: hidden;
 }
 
 .content {
   background: var(--bg-primary);
+  height: calc(100vh - 64px - 70px);
+  overflow: hidden;
+}
+
+.container {
+  height: 100%;
+  overflow: hidden;
 }
 
 .footer {
   text-align: center;
   background: var(--bg-header-footer);
   color: rgba(255, 255, 255, 0.65);
+  height: 70px;
+}
+.layout {
+  min-height: 100vh;
+  height: 100vh; 
+  overflow: hidden; 
+}
+
+.content {
+  background: var(--bg-primary);
+  height: calc(100vh - 64px - 70px); 
+  overflow: hidden; 
+}
+
+.container {
+  height: 100%;
+  overflow: hidden;
+}
+
+.footer {
+  text-align: center;
+  background: var(--bg-header-footer);
+  color: rgba(255, 255, 255, 0.65);
+  height: 70px;
 }
 
 @media (max-width: 768px) {
@@ -19,6 +52,7 @@
 
   .content {
     padding: 1rem;
+    height: calc(100vh - 56px - 60px);
   }
 
   .logo {
@@ -33,4 +67,19 @@
 
 .githubButton:hover {
   color: rgb(203, 188, 188) !important;
+}
+
+@media (max-width: 768px) {
+  .header {
+    padding: 0 1rem;
+  }
+
+  .content {
+    padding: 1rem;
+    height: calc(100vh - 56px - 60px);
+  }
+
+  .logo {
+    font-size: 1rem;
+  }
 }

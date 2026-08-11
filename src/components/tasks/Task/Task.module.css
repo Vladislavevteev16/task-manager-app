@@ -1,0 +1,62 @@
+.card {
+  margin-bottom: 12px;
+  transition: all 0.2s;
+}
+
+.card:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+.content {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  width: 100%;
+}
+
+.row {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 8px;
+}
+
+.description {
+  font-size: 13px;
+  color: #8c8c8c;
+  font-family: "Google Sans";
+}
+
+.date {
+  font-size: 11px;
+  color: #bfbfbf;
+  font-family: "Google Sans";
+}
+
+.editRow {
+  display: flex;
+  gap: 16px;
+}
+
+.editItem {
+  flex: 1;
+  margin-bottom: 0;
+}
+
+.editActions {
+  display: flex;
+  gap: 8px;
+  margin-top: 8px;
+}
+
+@media (max-width: 576px) {
+  .card :global(.ant-card-body) {
+    padding: 12px;
+  }
+
+  .editRow {
+    flex-direction: column;
+    gap: 0;
+  }
+}

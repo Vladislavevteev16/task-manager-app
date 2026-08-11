@@ -1,4 +1,5 @@
 import { useQuery, useMutation, useQueryClient } from "@tanstack/react-query";
+
 import { taskApi } from "../api/taskApi";
 
 import type { UpdateTaskDto, Status } from "../types/task.types";
@@ -7,7 +8,7 @@ const QUERY_KEYS = {
   TASKS: "tasks",
 } as const;
 
-export function useTasks() {
+export function useTaskManager() {
   const queryClient = useQueryClient();
 
   const {
@@ -71,7 +72,7 @@ export function useTasks() {
   };
 }
 
-export function useTask(id: string) {
+export function useGetTask(id: string) {
   return useQuery({
     queryKey: [QUERY_KEYS.TASKS, id],
     queryFn: () => taskApi.getTaskById(id),

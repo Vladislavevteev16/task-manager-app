@@ -1,4 +1,4 @@
-import { Link } from "react-router-dom";
+import { Link, NavLink } from "react-router-dom";
 import { useAppDispatch } from "../../../redux/store/hooks";
 
 import { Layout as AntLayout, Button } from "antd";
@@ -7,6 +7,7 @@ import {
   LogoutOutlined,
   PlusOutlined,
   ExclamationCircleOutlined,
+  UnorderedListOutlined,
 } from "@ant-design/icons";
 
 import { useLogout } from "../../../hooks/useLogout";
@@ -31,11 +32,15 @@ export const Header = () => {
           Task Manager
         </Link>
         <div className={s.actions}>
-          <Link to="/tasks">
-            <Button type="text" className={s.tasksLink}>
-              Задачи
-            </Button>
-          </Link>
+          <NavLink
+            to="/tasks"
+            className={({ isActive }) =>
+              `${s.navLink} ${isActive ? s.activeNavLink : ""}`
+            }
+          >
+            <UnorderedListOutlined />
+            <span>Tasks</span>
+          </NavLink>
 
           <Button
             className={s.createTaskButton}
@@ -43,7 +48,7 @@ export const Header = () => {
             icon={<PlusOutlined />}
             onClick={handleOpenCreateModal}
           >
-            Создать
+            Create
           </Button>
 
           <Button

@@ -38,6 +38,8 @@ const uiSlice = createSlice({
   },
   selectors: {
     selectIsOpenCreateModal: (state) => state.isCreateModalOpen,
+    selectStatusFilter: (state) => state.statusFilter,
+    selectSearchQuery: (state) => state.searchQuery,
   },
 });
 
@@ -49,6 +51,10 @@ export const {
   closeCreateModal,
 } = uiSlice.actions;
 
-export const { selectIsOpenCreateModal } = uiSlice.selectors;
+export const {
+  selectIsOpenCreateModal,
+  selectSearchQuery,
+  selectStatusFilter,
+} = uiSlice.selectors;
 
 export default uiSlice.reducer;
