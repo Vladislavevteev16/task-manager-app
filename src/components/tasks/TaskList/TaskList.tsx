@@ -9,9 +9,9 @@ import {
 
 import { Task } from "../Task";
 
-import { STATUS_LABELS, STATUSES } from "../../../types/task.types";
+import { STATUS_LABELS, STATUSES } from "@/types/task.types";
 
-import { useTaskList } from "../../../hooks/useTaskList";
+import { useTaskList } from "@/hooks/useTaskList";
 
 import s from "./TaskList.module.css";
 

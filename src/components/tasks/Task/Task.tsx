@@ -29,9 +29,9 @@ import {
   STATUSES,
   PRIORITIES,
   type Task as TaskType,
-} from "../../../types/task.types";
+} from "@/types/task.types";
 
-import { useTask } from "../../../hooks/useTask";
+import { useTask } from "@/hooks/useTask";
 
 const { Text } = Typography;
 

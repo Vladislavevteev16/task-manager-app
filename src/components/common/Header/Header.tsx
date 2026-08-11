@@ -1,5 +1,10 @@
 import { Link, NavLink } from "react-router-dom";
-import { useAppDispatch } from "../../../redux/store/hooks";
+
+import { useAppDispatch } from "@/redux/store/hooks";
+
+import { useLogout } from "@/hooks/useLogout";
+
+import { openCreateModal } from "@/redux/slices/uiSlice";
 
 import { Layout as AntLayout, Button } from "antd";
 
@@ -9,10 +14,6 @@ import {
   ExclamationCircleOutlined,
   UnorderedListOutlined,
 } from "@ant-design/icons";
-
-import { useLogout } from "../../../hooks/useLogout";
-
-import { openCreateModal } from "../../../redux/slices/uiSlice";
 
 import s from "./Header.module.css";
 
