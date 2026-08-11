@@ -1,6 +1,6 @@
 import { configureStore } from "@reduxjs/toolkit";
 
-import { requestAuth } from "../../api/authMockApi";
+import { requestAuth } from "@/api/authMockApi";
 
 import authReducer from "../slices/authSlice";
 import uiReducer from "../slices/uiSlice";

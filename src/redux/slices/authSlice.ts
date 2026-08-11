@@ -5,7 +5,7 @@ import {
 } from "@reduxjs/toolkit";
 
 import { isAxiosError } from "axios";
-import { requestAuth } from "../../api/authMockApi";
+import { requestAuth } from "@/api/authMockApi";
 
 type AuthState = {
   token: string | null;

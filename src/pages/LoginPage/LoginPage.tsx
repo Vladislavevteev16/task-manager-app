@@ -1,4 +1,4 @@
-import { LoginForm } from "../../components/auth";
+import { LoginForm } from "@/components/auth";
 
 import s from "./LoginPage.module.css";
 

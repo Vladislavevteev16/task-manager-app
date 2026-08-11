@@ -4,11 +4,11 @@ import { Card, Descriptions, Tag, Button, Typography, Spin } from "antd";
 
 import { ArrowLeftOutlined } from "@ant-design/icons";
 
-import { useGetTask } from "../../../hooks/useTaskManager";
+import { useGetTask } from "@/hooks/useTaskManager";
 
-import type { Task as TaskType } from "../../../types/task.types";
+import type { Task as TaskType } from "@/types/task.types";
 
-import { STATUS_LABELS, PRIORITY_LABELS } from "../../../types/task.types";
+import { STATUS_LABELS, PRIORITY_LABELS } from "@/types/task.types";
 
 const { Title, Text } = Typography;
 

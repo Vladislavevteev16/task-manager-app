@@ -6,13 +6,13 @@ import { useForm, Controller } from "react-hook-form";
 
 import { zodResolver } from "@hookform/resolvers/zod";
 
-import { useAppDispatch } from "../../../redux/store/hooks";
+import { useAppDispatch } from "@/redux/store/hooks";
+import { closeCreateModal } from "@/redux/slices/uiSlice";
 
-import { useTaskManager } from "../../../hooks/useTaskManager";
+import { useTaskManager } from "@/hooks/useTaskManager";
 
-import { closeCreateModal } from "../../../redux/slices/uiSlice";
 
-import { STATUSES, PRIORITIES } from "../../../types/task.types";
+import { STATUSES, PRIORITIES } from "@/types/task.types";
 
 import s from "./CreateTaskModal.module.css";
 

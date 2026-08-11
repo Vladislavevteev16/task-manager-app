@@ -4,7 +4,7 @@ import type {
   Task,
   CreateTaskDto,
   UpdateTaskDto,
-} from "../../types/task.types";
+} from "@/types/task.types";
 
 const ENDPOINT = "/tasks";
 

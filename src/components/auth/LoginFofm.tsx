@@ -8,9 +8,9 @@ import { useForm, Controller } from "react-hook-form";
 
 import { zodResolver } from "@hookform/resolvers/zod";
 
-import { useAppDispatch, useAppSelector } from "../../redux/store/hooks";
+import { useAppDispatch, useAppSelector } from "@/redux/store/hooks";
 
-import { login, selectAuthProperty } from "../../redux/slices/authSlice";
+import { login, selectAuthProperty } from "@/redux/slices/authSlice";
 
 import s from "./LoginForm.module.css";
 

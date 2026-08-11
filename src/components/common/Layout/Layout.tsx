@@ -8,7 +8,7 @@ import { ModalWrapper } from "../ModalWrapper";
 
 import { Header } from "../Header";
 
-import { CreateTaskModal } from "../../tasks/CreateTaskModal";
+import { CreateTaskModal } from "@/components/tasks/CreateTaskModal";
 
 const { Content, Footer } = AntLayout;
 

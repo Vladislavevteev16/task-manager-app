@@ -1,6 +1,6 @@
 import { createSlice, type PayloadAction } from "@reduxjs/toolkit";
 
-import type { Status } from "../../types/task.types";
+import type { Status } from "@/types/task.types";
 
 type UiState = {
   statusFilter: Status | "all";

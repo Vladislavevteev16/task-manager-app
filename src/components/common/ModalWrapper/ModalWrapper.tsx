@@ -4,7 +4,7 @@ import { useAppDispatch, useAppSelector } from "../../../redux/store/hooks";
 import {
   closeCreateModal,
   selectIsOpenCreateModal,
-} from "../../../redux/slices/uiSlice";
+} from "@/redux/slices/uiSlice";
 
 import s from "./ModalWrapper.module.css";
 
