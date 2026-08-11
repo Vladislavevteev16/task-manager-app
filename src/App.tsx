@@ -8,6 +8,7 @@ import { TaskInfo } from "./components/tasks/TaskInfo";
 
 import { ProtectedRoute } from "./components/common/ProtectedRoute";
 import { PublicRoute } from "./components/common/PublicRoute";
+import { NotFound } from "./components/common/NotFound";
 
 import "./App.css";
 
@@ -24,6 +25,7 @@ function App() {
       <Route element={<PublicRoute />}>
         <Route path="login" element={<LoginPage />} />
       </Route>
+      <Route path="*" element={<NotFound />} />
     </Routes>
   );
 }

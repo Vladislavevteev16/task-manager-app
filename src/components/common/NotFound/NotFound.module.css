@@ -1,0 +1,57 @@
+.container {
+  padding: 60px 20px;
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  min-height: 60vh;
+}
+
+.icon {
+  font-size: 64px;
+  color: #faad14;
+  margin-bottom: 16px;
+}
+
+.title {
+  font-size: 72px;
+  font-weight: 700;
+  margin: 0;
+  color: #1a1a1a;
+  line-height: 1;
+}
+
+.subtitle {
+  font-size: 24px;
+  font-weight: 600;
+  margin: 16px 0 8px 0;
+  color: #333;
+}
+
+.description {
+  font-size: 16px;
+  color: #8c8c8c;
+  margin: 0 0 32px 0;
+}
+
+.link {
+  padding: 10px 32px;
+  background: #5e6063;
+  color: #fff;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 15px;
+  font-weight: 500;
+  text-decoration: none;
+  transition: all 0.25s ease;
+  box-shadow: 0 2px 8px rgba(93, 97, 103, 0.3);
+}
+
+.link:hover {
+  background: #5e6063;
+  transform: translateY(-1px);
+  box-shadow: 0 4px 12px rgba(93, 97, 103, 0.3);
+  color: #fff;
+}

@@ -1,6 +1,6 @@
 import { useQuery, useMutation, useQueryClient } from "@tanstack/react-query";
 
-import { taskApi } from "../api/taskApi";
+import { taskApi } from "../api/taskApi/taskApi";
 
 import type { UpdateTaskDto, Status } from "../types/task.types";
 

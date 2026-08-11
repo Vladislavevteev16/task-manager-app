@@ -29,6 +29,8 @@ export const login = createAsyncThunk<
 
     const { token } = response.data;
 
+    localStorage.setItem("token", token);
+
     return token;
   } catch (error) {
     if (isAxiosError(error)) {
