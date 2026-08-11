@@ -1,6 +1,10 @@
 import { apiClient } from "./client";
 
-import type { Task, CreateTaskDto, UpdateTaskDto } from "../types/task.types";
+import type {
+  Task,
+  CreateTaskDto,
+  UpdateTaskDto,
+} from "../../types/task.types";
 
 const ENDPOINT = "/tasks";
 

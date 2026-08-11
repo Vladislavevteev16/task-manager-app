@@ -6,6 +6,6 @@ import { selectToken } from "../../../redux/slices/authSlice";
 
 export const PublicRoute = () => {
   const token = useAppSelector(selectToken);
-
-  return !token ? <Outlet /> : <Navigate to="/" replace />;
+  console.log(token);
+  return token ? <Navigate to="/tasks" replace /> : <Outlet />;
 };
