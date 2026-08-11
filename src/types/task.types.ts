@@ -10,7 +10,7 @@ export type Task = {
   createdAt: string;
 };
 
-export type CreateTaskDto = Omit<Task, "id" | "createdAt">;
+export type CreateTaskDto = Omit<Task, "id">;
 export type UpdateTaskDto = Partial<CreateTaskDto>;
 
 export const STATUSES = ["todo", "in_progress", "done"] as const;

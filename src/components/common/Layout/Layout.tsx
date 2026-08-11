@@ -4,11 +4,15 @@ import { Layout as AntLayout, Button } from "antd";
 
 import { GithubOutlined } from "@ant-design/icons";
 
+import { ModalWrapper } from "../ModalWrapper";
+
 import { Header } from "../Header";
 
-import s from "./Layout.module.css";
+import { CreateTaskModal } from "../../tasks/CreateTaskModal";
 
 const { Content, Footer } = AntLayout;
+
+import s from "./Layout.module.css";
 
 const GITHUB_LINK = "https://github.com/Vladislavevteev16/task-manager-app";
 
@@ -21,6 +25,9 @@ export const Layout = () => {
           <Outlet />
         </div>
       </Content>
+      <ModalWrapper>
+        <CreateTaskModal />
+      </ModalWrapper>
       <Footer className={s.footer}>
         <Button
           className={s.githubButton}

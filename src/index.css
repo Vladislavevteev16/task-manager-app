@@ -4,8 +4,8 @@
   --text-primary: #f8fafc;
   --text-link: #94a3b8;
   --text-link-hover: #cbd5e1;
-  --button-color: #818cf8;
-  --button-color-hover: #6366f1;
+  --button-color: #244654;
+  --button-color-hover: #2446548a;
 }
 
 * {
@@ -30,7 +30,6 @@ body {
   background: var(--bg-primary);
   color: #1e293b;
 }
-
 
 h1,
 h2,

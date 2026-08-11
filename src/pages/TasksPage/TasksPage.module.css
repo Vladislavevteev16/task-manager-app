@@ -1,0 +1,18 @@
+.taskPageContainer {
+  height: 100%;
+  overflow-y: auto;
+  padding: 0;
+}
+
+.taskPageContainer::-webkit-scrollbar {
+  width: 6px;
+}
+
+.taskPageContainer::-webkit-scrollbar-thumb {
+  background: #d9d9d9;
+  border-radius: 3px;
+}
+
+.taskPageContainer::-webkit-scrollbar-thumb:hover {
+  background: #bfbfbf;
+}

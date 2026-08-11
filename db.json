@@ -1,57 +1,28 @@
 {
   "tasks": [
     {
-      "id": "1",
-      "title": "Изучить React",
-      "description": "Пройти курс по React и освоить основные хуки",
-      "status": "todo",
-      "priority": "high",
-      "createdAt": "2026-08-01T10:00:00Z"
-    },
-    {
-      "id": "2",
-      "title": "Написать тестовое задание",
-      "description": "Реализовать Task Manager с использованием React + TypeScript",
-      "status": "in_progress",
-      "priority": "high",
-      "createdAt": "2026-08-05T14:30:00Z"
-    },
-    {
-      "id": "3",
-      "title": "Подготовиться к собеседованию",
-      "description": "Повторить алгоритмы и структуры данных",
-      "status": "done",
-      "priority": "medium",
-      "createdAt": "2026-08-10T09:15:00Z"
-    },
-    {
-      "id": "4",
-      "title": "Настроить ESLint и Prettier",
-      "description": "Настроить линтеры и форматтеры в проекте",
-      "status": "todo",
-      "priority": "low",
-      "createdAt": "2026-08-12T16:45:00Z"
-    },
-    {
-      "title": "вывв",
-      "description": "ывфв",
-      "status": "todo",
-      "priority": "medium",
-      "id": "Im2I6o_7zMg"
-    },
-    {
-      "title": "ппчап",
-      "description": "пчпп",
-      "status": "todo",
-      "priority": "medium",
-      "id": "hHWeFugipTk"
-    },
-    {
       "title": "dsad",
+      "description": "dsadas",
+      "status": "todo",
+      "priority": "medium",
+      "id": "j9g4S3HYCUY",
+      "createdAt": "2012 02 06"
+    },
+    {
+      "title": "das",
       "description": "dasdasd",
       "status": "todo",
       "priority": "medium",
-      "id": "3elz29A2-V8"
+      "id": "lQZysPl8btI",
+      "createdAt": "2012 02 06"
+    },
+    {
+      "title": "dasdas",
+      "description": "dsad",
+      "status": "todo",
+      "priority": "medium",
+      "createdAt": "2026-08-11T15:58:02.565Z",
+      "id": "-_pf2akAVrs"
     }
   ],
   "$schema": "./node_modules/json-server/schema.json"
