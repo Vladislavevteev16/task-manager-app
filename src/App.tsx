@@ -6,17 +6,24 @@ import { LoginPage } from "./pages/LoginPage";
 import { TasksPage } from "./pages/TasksPage";
 import { TaskInfo } from "./components/tasks/TaskInfo";
 
+import { ProtectedRoute } from "./components/common/ProtectedRoute";
+import { PublicRoute } from "./components/common/PublicRoute";
+
 import "./App.css";
 
 function App() {
   return (
     <Routes>
-      <Route path="/" element={<Layout />}>
-        <Route index element={<Navigate to="/tasks" replace />} />
-        <Route index path="tasks" element={<TasksPage />} />
-        <Route path="/tasks/:id" element={<TaskInfo />} />
+      <Route element={<ProtectedRoute />}>
+        <Route path="/" element={<Layout />}>
+          <Route index element={<Navigate to="/tasks" replace />} />
+          <Route index path="tasks" element={<TasksPage />} />
+          <Route path="/tasks/:id" element={<TaskInfo />} />
+        </Route>
       </Route>
-      <Route path="login" element={<LoginPage />} />
+      <Route element={<PublicRoute />}>
+        <Route path="login" element={<LoginPage />} />
+      </Route>
     </Routes>
   );
 }
