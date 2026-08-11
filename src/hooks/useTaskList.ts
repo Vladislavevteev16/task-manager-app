@@ -1,4 +1,4 @@
-import { useMemo, type ChangeEvent } from "react";
+import { useMemo, useState, type ChangeEvent } from "react";
 
 import {
   selectSearchQuery,
@@ -12,13 +12,23 @@ import { useAppDispatch, useAppSelector } from "../redux/store/hooks";
 import { useTaskManager } from "./useTaskManager";
 
 import { STATUSES, type Status } from "../types/task.types";
+import { useDebounce } from "./useDebounce";
+
+const DEBOUNCE_DELAY = 200;
 
 export const useTaskList = () => {
   const dispatch = useAppDispatch();
+
   const { tasks, isLoading, error } = useTaskManager();
 
   const statusFilter = useAppSelector(selectStatusFilter);
   const searchQuery = useAppSelector(selectSearchQuery);
+
+  const [localSearchQuery, setLocalSearchQuery] = useState(searchQuery);
+
+  const debouncedSetSearchQuery = useDebounce((value: string) => {
+    dispatch(setSearchQuery(value));
+  }, DEBOUNCE_DELAY);
 
   const filteredTasks = useMemo(() => {
     let result = tasks;
@@ -59,8 +69,11 @@ export const useTaskList = () => {
     return { total, ...byStatus };
   }, [tasks]);
 
-  const handleChangeSearchQuery = (e: ChangeEvent<HTMLInputElement>) =>
-    dispatch(setSearchQuery(e.target.value));
+  const handleChangeSearchQuery = (e: ChangeEvent<HTMLInputElement>) => {
+    const value = e.target.value;
+    setLocalSearchQuery(value);
+    debouncedSetSearchQuery(value);
+  };
 
   const handleSetStatusFilter = (type: Status | "all") =>
     dispatch(setStatusFilter(type));
@@ -70,7 +83,7 @@ export const useTaskList = () => {
     isLoading,
     error,
     statusFilter,
-    searchQuery,
+    searchQuery: localSearchQuery,
     filteredTasks,
     sortedTasks,
     stats,
